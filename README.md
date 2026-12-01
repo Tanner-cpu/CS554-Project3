@@ -44,39 +44,32 @@ The API listens on port **3000 inside its container**. The API code reads `REDIS
 terraform init
 ```
 <img width="888" height="345" alt="Screenshot 2026-11-30 210309" src="https://github.com/user-attachments/assets/3518adee-0c66-4057-b37a-a385fbc8c6c5" />
-
 ```bash 
 terraform fmt
 ```
 <img width="900" height="55" alt="Screenshot 2026-11-30 214315" src="https://github.com/user-attachments/assets/ece71504-8d3d-479a-beba-d4492f8f2217" />
-
 ```bash 
 terraform validate
 ```
 <img width="895" height="62" alt="Screenshot 2026-11-30 214334" src="https://github.com/user-attachments/assets/0fcfd00e-cf1f-4f8b-901d-03b7d69cc8c8" />
-
 ```bash 
 terraform plan
 ```
 <img width="1008" height="1148" alt="Screenshot 2026-11-30 214400" src="https://github.com/user-attachments/assets/58359323-f785-438b-b3c3-c2b67b5fe25d" />
 <img width="939" height="1147" alt="Screenshot 2026-11-30 214414" src="https://github.com/user-attachments/assets/24ad50cd-a8be-4492-b918-0fb24d9c2f4a" />
 <img width="1059" height="459" alt="Screenshot 2026-11-30 214432" src="https://github.com/user-attachments/assets/48065e4e-f38b-4501-b377-edf95fb95d88" />
-
 ```bash 
 terraform apply
 ```
 <img width="1123" height="412" alt="Screenshot 2026-11-30 214628" src="https://github.com/user-attachments/assets/303dc330-3c06-449e-8387-b0e9c616de2a" />
-
 ```bash 
 terraform output
 ```
 <img width="909" height="70" alt="image" src="https://github.com/user-attachments/assets/9a8328a6-50b7-4694-abd9-b711d4701a3e" />
-
 ```bash 
 curl http://localhost:8081
 ```
 <img width="931" height="450" alt="Screenshot 2026-11-30 214911" src="https://github.com/user-attachments/assets/7314c782-7e05-439e-a240-603b2c61a43f" />
-
 ```bash 
 terraform state list
 ```
