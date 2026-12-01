@@ -127,7 +127,7 @@ module.web_service.docker_volume.redis_data
 To run additional tests, we could repalce the redis container directly with terraform apply -replace="docker_container.redis" -auto-approve. If a resource is changed manually outside of Terraform, a condition called configuration drift occurs. This could result is differing infrastructure setups across teams. 
 
 ## Engineering Explanation 
-
+Terraform is a "flavor" of general-purpoise Infrastructure as Code that utilizes resources, such as Docker, to define the structure of an application. Docker, on the other hand, is a multi-container orchestration on a specific host. The container workload is the runtime execution of the application image (AWS - Amazon ECS, Azure - Container Apps). Network and Subnet Isolation is virtual networks that isolate workloads with firewalls and security group rules (AWS - Amazon VPC, Azure - Azure VNet). Persistent storage is storage that survives cotnainer restarts or replacements (AWS - Amazon EFS, Azure - Files). An external endpoint is a point tha texposes public traffic to internal private container ports (AWS - AWS ALB, Azure Application Gateway).
 
 
 
