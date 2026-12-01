@@ -71,6 +71,8 @@ Demonstrate an explicit variable change, document the before/after plan, and fin
 ```bash
 terraform destroy
 ```
+<img width="1027" height="412" alt="Screenshot 2026-11-30 215056" src="https://github.com/user-attachments/assets/45f4a9e5-705e-41e6-b373-0ad46398c6db" />
+
 
 Use the same variable file and workspace used for `apply` when running `destroy`. Identify and explain the final disposition of persistent volumes.
 
