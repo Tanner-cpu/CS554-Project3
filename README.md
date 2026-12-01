@@ -116,5 +116,19 @@ When updating a nonsecret variable (the given port number), Terraform had to rec
 
 ## State, Persistence, and Lifecycle
 
+Terraform believe it owns the following: 
+module.web_service.data.docker_image.api
+module.web_service.docker_container.api
+module.web_service.docker_container.redis
+module.web_service.docker_image.redis
+module.web_service.docker_network.network
+module.web_service.docker_volume.redis_data
+
+To run additional tests, we could repalce the redis container directly with terraform apply -replace="docker_container.redis" -auto-approve. If a resource is changed manually outside of Terraform, a condition called configuration drift occurs. This could result is differing infrastructure setups across teams. 
+
+## Engineering Explanation 
+
+
+
 
 
