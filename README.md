@@ -1,19 +1,4 @@
-# CS 454/554 Project 3 — Student Starter Package
-
-**Status:** starter scaffold, not a working Terraform solution. The assignment is in the course Assessment Library. Read that document for the full graded requirements.
-
-## What is supplied
-
-- `app/app.js`: unchanged HTTP/Redis service from Exercise 03.
-- `app/Dockerfile`: builds a local application image. No npm dependencies.
-- `versions.tf`: pinned Docker Terraform provider and CLI baseline.
-- `variables.tf`: example typed input variables.
-- `main.tf`: required infrastructure described as TODOs; students implement it.
-- `outputs.tf`: output TODO.
-- `terraform.tfvars.example`: sample nonsecret inputs.
-- `.gitignore`: excludes Terraform state, cached providers, and private variable files.
-
-**There is deliberately no complete Terraform implementation in this package.**
+# CS 454/554 Project 3 
 
 ## Requirements
 
@@ -37,8 +22,6 @@ Check that the image exists:
 docker image inspect cs454-project3-api:1.0
 ```
 
-Do **not** replace this familiar application with a new web service. The assessed work is infrastructure management.
-
 ## Step 2: Implement your Terraform infrastructure
 
 Complete the TODOs in `main.tf` and `outputs.tf`. The required architecture is:
@@ -54,14 +37,12 @@ localhost:<host_port>
 
 The API listens on port **3000 inside its container**. The API code reads `REDIS_HOST` (default: `redis`), `REDIS_PORT` (default: `6379`), and `SERVICE_NAME` from environment variables. Make its Redis hostname resolve through Docker DNS on your Terraform-managed network.
 
-Redis must not publish a host port.
 
 ## Step 3: Provision, test, change, and clean up
 
-After implementing the Terraform TODOs, your normal loop will be:
-
-```bash
 terraform init
+<img width="888" height="345" alt="Screenshot 2026-11-30 210309" src="https://github.com/user-attachments/assets/3518adee-0c66-4057-b37a-a385fbc8c6c5" />
+
 terraform fmt
 terraform validate
 terraform plan
@@ -70,7 +51,6 @@ terraform output
 curl http://localhost:8080
 curl http://localhost:8080
 terraform state list
-```
 
 If you configure a different host port, use that port in the curl command.
 
