@@ -50,9 +50,9 @@ terraform validate
 <img width="895" height="62" alt="Screenshot 2026-11-30 214334" src="https://github.com/user-attachments/assets/0fcfd00e-cf1f-4f8b-901d-03b7d69cc8c8" />
 
 terraform plan
-<img width="1059" height="459" alt="Screenshot 2026-11-30 214432" src="https://github.com/user-attachments/assets/48065e4e-f38b-4501-b377-edf95fb95d88" />
-<img width="939" height="1147" alt="Screenshot 2026-11-30 214414" src="https://github.com/user-attachments/assets/24ad50cd-a8be-4492-b918-0fb24d9c2f4a" />
 <img width="1008" height="1148" alt="Screenshot 2026-11-30 214400" src="https://github.com/user-attachments/assets/58359323-f785-438b-b3c3-c2b67b5fe25d" />
+<img width="939" height="1147" alt="Screenshot 2026-11-30 214414" src="https://github.com/user-attachments/assets/24ad50cd-a8be-4492-b918-0fb24d9c2f4a" />
+<img width="1059" height="459" alt="Screenshot 2026-11-30 214432" src="https://github.com/user-attachments/assets/48065e4e-f38b-4501-b377-edf95fb95d88" />
 
 terraform apply
 terraform output
