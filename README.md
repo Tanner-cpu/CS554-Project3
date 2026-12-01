@@ -111,6 +111,7 @@ In addition to the baseline:
 
 # Parameterize and Evolve 
 <img width="439" height="141" alt="Screenshot 2026-11-30 220723" src="https://github.com/user-attachments/assets/e55d7649-ecd0-441e-b96a-71d220a0b04b" />
+
 When updating a nonsecret variable (the given port number), Terraform had to recreate the api container. It needed to destroy the previous one and create a new one to apply the port changes properly. 
 
 
