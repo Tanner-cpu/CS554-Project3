@@ -55,16 +55,16 @@ terraform plan
 <img width="1059" height="459" alt="Screenshot 2026-11-30 214432" src="https://github.com/user-attachments/assets/48065e4e-f38b-4501-b377-edf95fb95d88" />
 
 terraform apply
+<img width="1123" height="412" alt="Screenshot 2026-11-30 214628" src="https://github.com/user-attachments/assets/303dc330-3c06-449e-8387-b0e9c616de2a" />
+
 terraform output
-curl http://localhost:8080
-curl http://localhost:8080
+<img width="909" height="70" alt="image" src="https://github.com/user-attachments/assets/9a8328a6-50b7-4694-abd9-b711d4701a3e" />
+
+curl http://localhost:8081
+<img width="931" height="450" alt="Screenshot 2026-11-30 214911" src="https://github.com/user-attachments/assets/7314c782-7e05-439e-a240-603b2c61a43f" />
+
 terraform state list
-
-If you configure a different host port, use that port in the curl command.
-
-Expected response: JSON containing `localCount`, `redisCount`, and `redisError`. The Redis counter should increment across requests and `redisError` should be `null` once Redis is ready.
-
-For the persistence test, replace only the API container and verify that the `redisCount` continues increasing. The Redis named volume should not be destroyed during this test. **This does not prove Redis durability across Redis-container replacement**; that would require a separately designed persistence test and suitable Redis persistence settings.
+<img width="901" height="139" alt="Screenshot 2026-11-30 214938" src="https://github.com/user-attachments/assets/05ff6a40-a30c-4195-a23c-12fa8961b1a1" />
 
 Demonstrate an explicit variable change, document the before/after plan, and finish with:
 
